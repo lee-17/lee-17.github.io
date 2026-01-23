@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Carat Crumbs | Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Carat Crumbs</h1>
+    <p>Welcome back, Carat 💎</p>
+</header>
+
+<div class="container">
+<main>
+    <h2>Login</h2>
+ <div class="wrappp">
+            <form id="LoginStatik">
+                <h1>Log In</h1>
+                <div class="input-box">
+                    <input type="text" id="username" placeholder="Username" required>
+                    <i class='bx bxs-user-circle'></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" id="password" placeholder="Password" required>
+                    <i class='bx bxs-lock-alt' ></i>
+                </div>
+                 <p id="message" class="error-message"></p>
+                <div class="remembernforgot">
+                    <label><input type="checkbox"> Remember me</label>
+                </div>
+
+                <input type="submit" class="submitbutton" value="Login">
+
+                <div class="register-link">
+                    <p>Don't have an account? <a href="signup.html">Register</a></p>
+                </div>
+            </form>
+        </div>
+        
+        <p id="message"></p>
+        <script src="login.js"></script>
+    </body>
+</html>
