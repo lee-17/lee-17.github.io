@@ -11,6 +11,5 @@ document.getElementById("contactForm").addEventListener("submit", function (e) {
     } else {
         response.textContent = "Thank you for contacting us, " + name + "!";
         response.style.color = "green";
-        this.reset();
     }
 });

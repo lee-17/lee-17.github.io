@@ -14,33 +14,49 @@
     <p>Create your Carat account ✨</p>
 </header>
 
- <div class="wrappp">
-        <form id="SignupStatik">
-            <h1>Sign Up</h1>
+<div class="wrappp">
+    <form id="SignupStatik">
+        <h1>Sign Up</h1>
 
-            <div class="input-box">
-                <input type="text" id="username" placeholder="Create Username" required>
-                <i class='bx bxs-user-circle'></i>
-            </div>
+        <div class="input-box">
+            <input type="text" id="firstname" placeholder="First Name" required>
+        </div>
 
-            <div class="input-box">
-                <input type="password" id="entpassword" placeholder="Create Password" required>
-                <i class='bx bxs-lock-alt'></i>
-            </div>
+        <div class="input-box">
+            <input type="text" id="lastname" placeholder="Last Name" required>
+        </div>
 
-            <div class="input-box">
-                <input type="password" id="conpassword" placeholder="Confirm Password" required>
-                <i class='bx bxs-lock-alt'></i>
-            </div>
-            <p id="message" class="error-message"></p>
-            <input type="submit" class="submitbutton" value="Sign Up">
+        <div class="input-box">
+            <input type="email" id="email" placeholder="Email Address" required>
+        </div>
 
-            <div class="register-link">
-                <p>Already have an account? <a href="login.html">Login</a></p>
-            </div>
-        </form>
-    </div>
-    <script src="signup.js"></script>
+        <div class="input-box">
+            <input type="password" id="entpassword" placeholder="Create Password" required>
+        </div>
+
+        <div class="input-box">
+            <input type="password" id="conpassword" placeholder="Confirm Password" required>
+        </div>
+
+        <div class="input-box">
+            <input type="tel" id="mobile" placeholder="Mobile Number" required>
+        </div>
+
+        <div class="input-box">
+            <input type="text" id="address" placeholder="Home Address" required>
+        </div>
+
+        <p id="message" class="error-message"></p>
+
+        <input type="submit" class="submitbutton" value="Sign Up">
+
+        <div class="register-link">
+            <p>Already have an account? <a href="login.html">Login</a></p>
+        </div>
+    </form>
+</div>
+
+<script src="signup.js"></script>
 
 </body>
 </html>

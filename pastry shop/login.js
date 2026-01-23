@@ -1,16 +1,17 @@
-
 document.getElementById("LoginStatik").addEventListener("submit", function(event) {
     event.preventDefault();
 
-    const usernameInput = document.getElementById("username").value;
-    const passwordInput = document.getElementById("password").value;
-    const storedUsername = localStorage.getItem("storedUsername");
-    const storedPassword = localStorage.getItem("storedPassword");
+    const enteredEmail = document.getElementById("email").value;
+    const enteredPassword = document.getElementById("password").value;
 
-    if (usernameInput === storedUsername && passwordInput === storedPassword) {
+    const storedEmail = localStorage.getItem("email");
+    const storedPassword = localStorage.getItem("password");
+
+    if (enteredEmail === storedEmail && enteredPassword === storedPassword) {
         document.getElementById("message").textContent = "Login successful!";
-        window.location.href = "index.html";
+        window.location.href = "index.html"; 
     } else {
-        document.getElementById("message").textContent = "Login failed. Please try again.";
+        document.getElementById("message").textContent =
+            "Invalid email or password. Please try again.";
     }
 });

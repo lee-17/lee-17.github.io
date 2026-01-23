@@ -1,17 +1,30 @@
-
 document.getElementById("SignupStatik").addEventListener("submit", function(event) {
     event.preventDefault();
 
-    const username = document.getElementById("username").value;
-    const password2 = document.getElementById("entpassword").value;
-    const password1 = document.getElementById("conpassword").value;
+    const firstName = document.getElementById("firstname").value;
+    const lastName = document.getElementById("lastname").value;
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("entpassword").value;
+    const confirmPassword = document.getElementById("conpassword").value;
+    const mobile = document.getElementById("mobile").value;
+    const address = document.getElementById("address").value;
 
-    if (password1 === password2) {
-        localStorage.setItem("storedUsername", username);
-        localStorage.setItem("storedPassword", password1);
-        document.getElementById("message").textContent = "Signup successful!";    
-        window.location.href = "login.html";
-    } else {
-        document.getElementById("message").textContent = "Passwords do not match. Please try again.";
+    if (password !== confirmPassword) {
+        document.getElementById("message").textContent =
+            "Passwords do not match. Please try again.";
+        return;
     }
+
+    // Store user data in localStorage
+    localStorage.setItem("firstName", firstName);
+    localStorage.setItem("lastName", lastName);
+    localStorage.setItem("email", email);
+    localStorage.setItem("password", password);
+    localStorage.setItem("mobile", mobile);
+    localStorage.setItem("address", address);
+
+    document.getElementById("message").textContent = "Signup successful!";
+
+    // Redirect to login page
+    window.location.href = "login.html";
 });
