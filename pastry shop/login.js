@@ -9,7 +9,7 @@ document.getElementById("LoginStatik").addEventListener("submit", function(event
 
     if (enteredEmail === storedEmail && enteredPassword === storedPassword) {
         document.getElementById("message").textContent = "Login successful!";
-        window.location.href = "index.html"; 
+        window.location.href = "profile.html"; 
     } else {
         document.getElementById("message").textContent =
             "Invalid email or password. Please try again.";
