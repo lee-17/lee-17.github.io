@@ -35,7 +35,7 @@ form textarea {
     height: 90px;
 }
 
-/* Buttons */
+
 form button {
     width: 100%;
     background: #d88a78;
@@ -54,7 +54,6 @@ form button:hover {
     background: #c47462;
 }
 
-/* Response Messages */
 #loginResponse,
 #signupResponse {
     text-align: center;
@@ -62,7 +61,6 @@ form button:hover {
     margin-top: 15px;
 }
 
-/* Links under forms */
 main p a {
     color: #5a2c1d;
     font-weight: bold;
@@ -73,8 +71,6 @@ main p a:hover {
     text-decoration: underline;
 }
 
-
-/* Header */
 header {
     background: #f5e6dc;
     padding: 20px;
@@ -86,18 +82,17 @@ header h1 {
     color: #5a2c1d;
     margin: 0;
 }
-/* Tagline */
 header p {
     font-style: italic;
     color: #654321;
     margin-top: 5px;
 }
-/* Layout */
+
 .container {
     display: flex;
 }
 
-/* Sidebar */
+
 aside {
     width: 200px;
     background: #d88a78;
@@ -117,13 +112,13 @@ aside a:hover {
     text-decoration: underline;
 }
 
-/* Main Content */
+
 main {
     flex: 1;
     padding: 20px;
 }
 
-/* Products */
+
 .products {
     display: flex;
     gap: 30px;
@@ -146,7 +141,7 @@ main {
     transform: translateY(-8px);
 }
 
-/* Product Image */
+
 .product img {
     width: 100%;
     height: 180px;
@@ -156,7 +151,7 @@ main {
     padding: 10px;
 }
 
-/* Product Name */
+
 .product p strong {
     display: block;
     font-size: 18px;
@@ -164,7 +159,7 @@ main {
     color: #5a4a42;
 }
 
-/* Price */
+
 .product p:last-child {
     font-size: 16px;
     font-weight: bold;
@@ -172,7 +167,7 @@ main {
     margin-top: 8px;
 }
 
-/* Footer */
+
 footer {
     width: 100%;
     background: rgba(245, 230, 220, 0.95);
